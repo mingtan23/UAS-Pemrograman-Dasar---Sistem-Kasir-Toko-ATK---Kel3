@@ -1,0 +1,76 @@
+                           PROBLEM STATEMENT DAN ANALISIS KEBUTUHAN
+Sistem Informasi Toko ATK Alam Jaya
+
+1. Problem Statement
+
+- Beberapa masalah yang dialami oleh pengguna sistem, terutama pemilik dan pegawai toko, antara lain:
+
+- Pencatatan data barang masih dilakukan secara manual sehingga membutuhkan waktu cukup lama.
+
+- Pencarian data barang dan harga kurang praktis karena harus melihat catatan satu per satu.
+
+- Pengelolaan stok belum dapat dilakukan secara otomatis dan real-time.
+
+- Pembuatan laporan penjualan, pembelian, dan stok membutuhkan waktu karena harus merekap data terlebih dahulu.
+
+- Pemilik toko mengalami kesulitan dalam memperoleh informasi mengenai kondisi stok dan hasil penjualan secara cepat.
+
+2. Analisis Kebutuhan
+
+Analisis kebutuhan sistem informasi Toko ATK Alam Jaya dibagi menjadi beberapa bagian sebagai berikut:
+
+A. Input (Masukan)
+
+- Data barang, seperti kode barang, nama barang, kategori, harga, dan jumlah stok.
+
+- Data penjualan, seperti barang yang dibeli, jumlah barang, dan total pembayaran.
+
+- Data pembelian barang dari pemasok.
+
+- Data pemasok, seperti nama pemasok dan kontak.
+
+- Data pengguna sistem, seperti username dan password.
+
+B. Proses
+
+- Mengelola data barang, seperti menambah, mengubah, menghapus, dan mencari data barang.
+
+- Mengelola transaksi penjualan dan menghitung total pembayaran secara otomatis.
+
+- Mengelola data pembelian barang dari pemasok.
+
+- Memperbarui jumlah stok secara otomatis ketika terjadi transaksi penjualan atau pembelian.
+
+- Mengolah data penjualan, pembelian, dan stok menjadi laporan.
+
+- Menyediakan informasi stok barang untuk membantu pemilik toko memantau persediaan.
+
+C. Output (Keluaran)
+
+- Informasi data barang beserta harga dan jumlah stok.
+
+- Struk atau bukti transaksi penjualan.
+
+- Informasi data pembelian barang.
+
+- Laporan penjualan.
+
+- Laporan pembelian.
+
+- Laporan persediaan atau stok barang.
+
+- Informasi barang yang stoknya hampir habis.
+
+D. Batasan Masalah
+
+- Sistem hanya digunakan untuk membantu pengelolaan data pada Toko ATK Alam Jaya.
+
+- Sistem berfokus pada pengelolaan data barang, penjualan, pembelian, dan stok.
+
+- Pengguna sistem dibatasi pada pemilik toko dan pegawai yang memiliki hak akses.
+
+- Sistem hanya mengelola transaksi penjualan dan pembelian barang yang terjadi di toko.
+
+- Sistem tidak membahas pengelolaan gaji pegawai dan keuangan secara menyeluruh.
+
+- Sistem tidak membahas pemesanan barang secara online.
